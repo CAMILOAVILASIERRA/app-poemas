@@ -1,0 +1,122 @@
+001 BOLD:False SZ:36.0 ALIGN:CENTER (1) | TRIPTICO LUNAR
+003 BOLD:False SZ:22.0 ALIGN:CENTER (1) | POEMAS
+006 BOLD:False SZ:18.0 ALIGN:CENTER (1) | AURA INÉS BARÓN DE ÁVILA
+007 BOLD:False SZ:10.0 ALIGN:CENTER (1) | Copyright © 2023 AURA INÉS BARÓN DE ÁVILA
+008 BOLD:False SZ:10.0 ALIGN:CENTER (1) | Todos los derechos reservados.
+009 BOLD:False SZ:10.0 ALIGN:CENTER (1) | ISBN: 9798310502307
+013 BOLD:False SZ:0 ALIGN:None | DEDICATORIA
+016 BOLD:False SZ:10.0 ALIGN:None | A mi Esposo Arquímedes Ávila M.
+018 BOLD:False SZ:10.0 ALIGN:None | A nuestros Hijos:
+020 BOLD:False SZ:10.0 ALIGN:None | Juan Carlos, Mónica, Mabel y Arquímedes
+022 BOLD:False SZ:10.0 ALIGN:None | A nuestros Nietos:
+024 BOLD:False SZ:10.0 ALIGN:None | Juan David, Camilo; Laura Daniela
+026 BOLD:False SZ:10.0 ALIGN:None | Y Juan Manuel
+028 BOLD:False SZ:10.0 ALIGN:None | A mis Hermanas y Hermanos
+030 BOLD:False SZ:10.0 ALIGN:None | Sobrinas y Sobrinos y
+032 BOLD:False SZ:10.0 ALIGN:None | Y a toda Nuestra Familia.
+035 BOLD:False SZ:0 ALIGN:None | CONTENIDO
+041 BOLD:False SZ:0 ALIGN:None | AGRADECIMIENTOS
+044 BOLD:False SZ:14.0 ALIGN:JUSTIFY (3) | Agradezco a Dios Todo poderoso quien me dio la vid
+046 BOLD:False SZ:14.0 ALIGN:JUSTIFY (3) | Con admiración y respeto presento mis sentimientos
+048 BOLD:False SZ:14.0 ALIGN:JUSTIFY (3) | A la Corporación Alejandría mi especial reconocimi
+050 BOLD:False SZ:14.0 ALIGN:JUSTIFY (3) | A mi esposo, mis sentimientos de eterna gratitud p
+052 BOLD:False SZ:14.0 ALIGN:JUSTIFY (3) | Gracias a todos los que forman parte de mi vida.
+054 BOLD:False SZ:0 ALIGN:JUSTIFY (3) | PRÓLOGO
+056 BOLD:False SZ:14.0 ALIGN:JUSTIFY (3) | Desde mi vinculación a la Academia Boyacense de la
+058 BOLD:False SZ:14.0 ALIGN:JUSTIFY (3) | Teniendo en cuenta esa reflexión, hace un par de a
+060 BOLD:False SZ:14.0 ALIGN:JUSTIFY (3) | Aura Inés Barón de Ávila, próxima a cumplir 15 lus
+062 BOLD:False SZ:14.0 ALIGN:JUSTIFY (3) | Ese Chivatá, del mismo color de las montañas suiza
+064 BOLD:False SZ:14.0 ALIGN:JUSTIFY (3) | Como integrante de la Academia Boyacense de la Len
+065 BOLD:False SZ:14.0 ALIGN:JUSTIFY (3) | Sus obras no sólo son fruto de su intelectualidad,
+067 BOLD:False SZ:14.0 ALIGN:JUSTIFY (3) | Aura Inés Barón de Ávila se consagra a desarrollar
+069 BOLD:False SZ:14.0 ALIGN:JUSTIFY (3) | Para ella, la palabra llegó para aprisionarla en s
+071 BOLD:False SZ:14.0 ALIGN:JUSTIFY (3) | Bien sea con el titilar de las estrellas, o con lo
+073 BOLD:False SZ:14.0 ALIGN:JUSTIFY (3) | Y es que todo está ahí, en las huellas de los cami
+075 BOLD:False SZ:14.0 ALIGN:JUSTIFY (3) | Igualmente, en sus cuentos y fábulas, Aura Inés Ba
+077 BOLD:False SZ:14.0 ALIGN:JUSTIFY (3) | Así, aunque morimos cada día en el poema triste y 
+079 BOLD:False SZ:14.0 ALIGN:JUSTIFY (3) | Por eso es que día a día, con esos poemas de Aura 
+081 BOLD:False SZ:14.0 ALIGN:JUSTIFY (3) | Finalmente, en las sombras distantes, o en las tar
+083 BOLD:False SZ:14.0 ALIGN:RIGHT (2) | HERNÁN OLANO GARCÍA
+086 BOLD:False SZ:0 ALIGN:None | PRESENTACIÓN
+089 BOLD:True SZ:11.0 ALIGN:RIGHT (2) | Poesía: Eco de la melodía del universo,
+090 BOLD:True SZ:11.0 ALIGN:RIGHT (2) | en el corazón humano.
+091 BOLD:True SZ:11.0 ALIGN:RIGHT (2) | Tagores
+093 BOLD:False SZ:0 ALIGN:JUSTIFY (3) | Esta obra poética titulada tríptico lunar, hace ho
+095 BOLD:False SZ:0 ALIGN:JUSTIFY (3) | Desde el océano sensible de la emoción nace esta o
+097 BOLD:False SZ:0 ALIGN:JUSTIFY (3) | Escribo poesía porque es mi deleite hacer uso del 
+099 BOLD:False SZ:0 ALIGN:JUSTIFY (3) | Ya decía Jorge Luis Borges:" La tarea literaria no
+101 BOLD:False SZ:36.0 ALIGN:CENTER (1) | AMOR
+105 BOLD:False SZ:0 ALIGN:CENTER (1) | SUEÑOS
+107 BOLD:False SZ:0 ALIGN:CENTER (1) | Fui de la mano de la madrugada
+108 BOLD:False SZ:0 ALIGN:CENTER (1) | para ver los luceros
+109 BOLD:False SZ:0 ALIGN:CENTER (1) | cual brillantes gaviotas
+110 BOLD:False SZ:0 ALIGN:CENTER (1) | posarse en la laguna.
+112 BOLD:False SZ:0 ALIGN:CENTER (1) | Entre el frescor de aromas,
+113 BOLD:False SZ:0 ALIGN:CENTER (1) | ebria el alma cantaba
+114 BOLD:False SZ:0 ALIGN:CENTER (1) | las memorias celestes
+115 BOLD:False SZ:0 ALIGN:CENTER (1) | que dormían los crepúsculos.
+117 BOLD:False SZ:0 ALIGN:CENTER (1) | Evoqué tu sonrisa
+118 BOLD:False SZ:0 ALIGN:CENTER (1) | recordando los caminos blancos,
+119 BOLD:False SZ:0 ALIGN:CENTER (1) | la casa vieja llena de suspiros
+120 BOLD:False SZ:0 ALIGN:CENTER (1) | y en sus aleros los colgantes nidos.
+122 BOLD:False SZ:0 ALIGN:CENTER (1) | Evoqué tu dulzura
+123 BOLD:False SZ:0 ALIGN:CENTER (1) | en esta hora amable de ternuras,
+124 BOLD:False SZ:0 ALIGN:CENTER (1) | de quietud y sinfonías posibles
+125 BOLD:False SZ:0 ALIGN:CENTER (1) | sobre el oro otoñal de mis jardines.
+127 BOLD:False SZ:0 ALIGN:CENTER (1) | Tu imagen abrazando aquel paisaje
+128 BOLD:False SZ:0 ALIGN:CENTER (1) | mi frente acariciaba
+129 BOLD:False SZ:0 ALIGN:CENTER (1) | en esa madrugada
+130 BOLD:False SZ:0 ALIGN:CENTER (1) | de la vida.
+131 BOLD:False SZ:0 ALIGN:RIGHT (2) | 2019
+135 BOLD:False SZ:0 ALIGN:CENTER (1) | DÉJAME
+137 BOLD:False SZ:0 ALIGN:CENTER (1) | Ven no me abandones,
+138 BOLD:False SZ:0 ALIGN:CENTER (1) | déjame que te encuentre
+139 BOLD:False SZ:0 ALIGN:CENTER (1) | en la amapola abierta
+140 BOLD:False SZ:0 ALIGN:CENTER (1) | suavidad en tus manos.
+142 BOLD:False SZ:0 ALIGN:CENTER (1) | Quiero sentirte así
+143 BOLD:False SZ:0 ALIGN:CENTER (1) | en la mañana fresca,
+144 BOLD:False SZ:0 ALIGN:CENTER (1) | retozando tranquila
+145 BOLD:False SZ:0 ALIGN:CENTER (1) | sobre la blanda hierba.
+147 BOLD:False SZ:0 ALIGN:CENTER (1) | Déjame junto a ti
+148 BOLD:False SZ:0 ALIGN:CENTER (1) | para mirar los astros,
+149 BOLD:False SZ:0 ALIGN:CENTER (1) | que acarician tus ojos
+150 BOLD:False SZ:0 ALIGN:CENTER (1) | en la noche callada.
+152 BOLD:False SZ:0 ALIGN:CENTER (1) | No quiero que te alejes
+153 BOLD:False SZ:0 ALIGN:CENTER (1) | porque llevas el cofre,
+154 BOLD:False SZ:0 ALIGN:CENTER (1) | de todos mis secretos
+155 BOLD:False SZ:0 ALIGN:CENTER (1) | y todas mis preguntas.
+157 BOLD:False SZ:0 ALIGN:CENTER (1) | No quiero que sea
+158 BOLD:False SZ:0 ALIGN:CENTER (1) | el tiempo que en su
+159 BOLD:False SZ:0 ALIGN:CENTER (1) | disfraz irónico, robe el
+160 BOLD:False SZ:0 ALIGN:CENTER (1) | tesoro inmenso
+161 BOLD:False SZ:0 ALIGN:CENTER (1) | de sentir tu alma buena.
+163 BOLD:False SZ:0 ALIGN:CENTER (1) | Déjame adivinarte
+164 BOLD:False SZ:0 ALIGN:CENTER (1) | en el azul del aire,
+165 BOLD:False SZ:0 ALIGN:CENTER (1) | como si tu caricia
+166 BOLD:False SZ:0 ALIGN:CENTER (1) | se deslizara toda
+167 BOLD:False SZ:0 ALIGN:CENTER (1) | sobre mi desnudez
+168 BOLD:False SZ:0 ALIGN:CENTER (1) | vestida en tu mirada.
+169 BOLD:False SZ:0 ALIGN:RIGHT (2) | 2011
+171 BOLD:False SZ:0 ALIGN:CENTER (1) | ROMANCE
+173 BOLD:False SZ:0 ALIGN:CENTER (1) | Esa tarde...
+174 BOLD:False SZ:0 ALIGN:CENTER (1) | con aroma de violetas,
+175 BOLD:False SZ:0 ALIGN:CENTER (1) | de jazmines y ternuras inefables,
+176 BOLD:False SZ:0 ALIGN:CENTER (1) | de silencios en la estancia,
+177 BOLD:False SZ:0 ALIGN:CENTER (1) | suave luz en el crepúsculo
+178 BOLD:False SZ:0 ALIGN:CENTER (1) | del ensueño de las flores
+179 BOLD:False SZ:0 ALIGN:CENTER (1) | que se besan bajo el manto de la sombra.
+182 BOLD:False SZ:0 ALIGN:CENTER (1) | ¡Oh, momento!
+183 BOLD:False SZ:0 ALIGN:CENTER (1) | del arrullo a mis anhelos,
+184 BOLD:False SZ:0 ALIGN:CENTER (1) | bajo cielos soñadores
+185 BOLD:False SZ:0 ALIGN:CENTER (1) | como estrella augusta y pura.
+187 BOLD:False SZ:0 ALIGN:CENTER (1) | Como lirios entreabiertos
+188 BOLD:False SZ:0 ALIGN:CENTER (1) | tu belleza desbordaba
+189 BOLD:False SZ:0 ALIGN:CENTER (1) | en las tenues claridades.
+191 BOLD:False SZ:0 ALIGN:CENTER (1) | Y mi rostro, dulce y virgen...
+192 BOLD:False SZ:0 ALIGN:CENTER (1) | y tu anhelo...
+193 BOLD:False SZ:0 ALIGN:CENTER (1) | de caricias en praderas ignoradas,
+194 BOLD:False SZ:0 ALIGN:CENTER (1) | en las flores del crepúsculo
+195 BOLD:False SZ:0 ALIGN:CENTER (1) | misteriosas y encarnadas,
+196 BOLD:False SZ:0 ALIGN:CENTER (1) | se deslizan al arrullo de la luna
+197 BOLD:False SZ:0 ALIGN:CENTER (1) | como música encantada.
+199 BOLD:False SZ:0 ALIGN:CENTER (1) | Esa tarde...

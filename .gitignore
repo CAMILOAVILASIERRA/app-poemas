@@ -1,0 +1,48 @@
+# Standard Python/JS/Android .gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+.env
+
+# JavaScript/Web
+node_modules/
+dist/
+.DS_Store
+
+# Android/Java/Kotlin
+.gradle/
+build/
+*.iml
+.idea/
+local.properties
+.kotlin/
+captures/
+.externalNativeBuild
+.cxx
+google-services.json
+
+# Specialized
+neural_map.json
+*.xlsx
+*.pdf
+*.zip
+*.rar
+*.7z
+*.exe
+*.bin
+*.bak
+*.dpj
+*.pkgx
+vg/
+tar/
+temp/
+sound/
+image/
+HMI0/
+SIERRA_DATA_PERSISTENTE_NO_BORRAR/

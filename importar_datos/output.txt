@@ -1,0 +1,60 @@
+EXTRACTOR DE POEMAS v2
+==================================================
+
+Procesando POEMAS (poemas)...
+  [AL MAESTRO ber.docx] 2 poemas
+  [AL MAESTRO Y ESCRITOR BEOLO.docx] 0 poemas
+  [CECILITA.docx] 0 poemas
+  [Documento Aura Inés.docx] 10 poemas
+  Filtros de calidad eliminaron: 6
+  [Ecología y Medio Ambiente (1).docx] 7 poemas
+  Filtros de calidad eliminaron: 2
+  [Ecología y Medio Ambiente.docx] 7 poemas
+  Filtros de calidad eliminaron: 2
+  [ENCUENTRO y PALABRAS.docx] 2 poemas
+  [Esperanza.docx] 2 poemas
+  [EXHORTACIÓN.docx] 1 poemas
+  [HOMENAJE  POSTUMO ALICIA BERNAL DE MONDRAGÓN.docx] 4 poemas
+  [LA PALABRA Y LA CANCIÓN DEL SILENCIO.docx] 2 poemas
+  [Libro Antología Poética IX Edición..docx] 11 poemas
+  [LLORA LA TIERRA.docx] 0 poemas
+  [No deja de llover.docx] 2 poemas
+  [Nuevos Poemas abuelita.docx] 13 poemas
+  [POEMA CASA PATERNA - MIS PALABRAS.docx] 0 poemas
+  [Poemas 2024 septiembre.docx] 11 poemas
+  Filtros de calidad eliminaron: 1
+  [Poemas Ave Viajera.docx] 6 poemas
+  [Poemas.docx] 3 poemas
+  [SOMERA SEMBLANZA.docx] 7 poemas
+  Filtros de calidad eliminaron: 6
+  [Todos Los Poemas-ACTUALIZADO SEPTIEMBRE 2024.docx] 92 poemas
+  Filtros de calidad eliminaron: 6
+  [Todos Los Poemas.docx] 81 poemas
+  Filtros de calidad eliminaron: 7
+  [Trabajo POLIMNIA.docx] 2 poemas
+  [TRABAJO UNILETRAS.docx] 5 poemas
+  Filtros de calidad eliminaron: 1
+
+Procesando LIBROS (libros)...
+  [Libro Memorias en el Tiempo.docx] 88 poemas
+  LIBRO: 'Memorias en el Tiempo' → 88 poemas
+  Filtros de calidad eliminaron: 5
+  [LIBRO TRIPTICO LUNAR 2. 0.docx] 7 poemas
+  LIBRO: 'TRIPTICO LUNAR' → 7 poemas
+  Filtros de calidad eliminaron: 6
+  [Tonalidades de la Vida ULTIMA VERSION.docx] 54 poemas
+  LIBRO: 'Poemas' → 54 poemas
+  Filtros de calidad eliminaron: 6
+
+Deduplicando poemas individuales (239 total)...
+  Duplicados eliminados: 133 → 106 únicos
+
+JSON guardado: poems_extracted.json
+Kotlin guardado: SeedData.kt
+
+RESUMEN:
+  Poemas individuales: 106
+  Libros: 3
+    - Memorias en el Tiempo: 83 poemas
+    - TRIPTICO LUNAR: 1 poemas
+    - Poemas: 48 poemas

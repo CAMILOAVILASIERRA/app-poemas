@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="poemas_bg">#F6EFE2</color>
+    <color name="poemas_surface">#FFFFF8</color>
+    <color name="poemas_primary">#123F3A</color>
+    <color name="poemas_on_primary">#FFFFFF</color>
+    <color name="poemas_on_bg">#241C18</color>
+    <color name="poemas_outline">#C49A48</color>
+</resources>
